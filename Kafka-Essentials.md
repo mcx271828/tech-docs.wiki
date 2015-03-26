@@ -1,7 +1,7 @@
 # Kafka Essentials
 
 ## Quickstart
-Kafka 0.8.2.
+Kafka 0.8.2.0
 
 Install:
 ```
@@ -55,6 +55,18 @@ Consumer:
 * [The Log: What every software engineer should know about real-time data's unifying abstraction](http://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 
 
+## Clients
+### Producer API
+* new Java producer API
+* legacy Scala producer API
+
+### Consumer API
+* High Level Consumer API
+* Simple Consumer API
+
+### Kafka Hadoop Consumer API
+linkedin camus
+
 ## Performance Test and Tuning
 
 
@@ -93,6 +105,7 @@ References:
 * [Install Add-on Services with Custom Service Descriptor Files](http://www.cloudera.com/content/cloudera/en/documentation/core/latest/topics/cm_mc_addon_services.html#concept_qbv_3jk_bn_unique_1)
 
 ## Operations
+Yahoo Kafka-Manager
 
 References:
 
