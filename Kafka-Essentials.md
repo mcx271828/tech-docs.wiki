@@ -91,3 +91,9 @@ References:
 
 * http://www.cloudera.com/content/cloudera/en/documentation/cloudera-kafka/latest/topics/kafka.html
 * [Install Add-on Services with Custom Service Descriptor Files](http://www.cloudera.com/content/cloudera/en/documentation/core/latest/topics/cm_mc_addon_services.html#concept_qbv_3jk_bn_unique_1)
+
+## Operations
+
+References:
+
+* https://github.com/yahoo/kafka-manager
