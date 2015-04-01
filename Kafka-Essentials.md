@@ -4,16 +4,18 @@
 Kafka 0.8.2.0
 
 Install:
-```
+
+~~~
 tar -xzf kafka_2.10-0.8.2.0.tgz -C /usr/local
 ln -s /usr/local/kafka_2.10-0.8.2.0 /usr/local/kafka
-```
+~~~
 
 Config:
-```
+
+~~~
 vi /usr/local/kafka/config/server.properties
 advertised.host.name=<public network ip, not use private network ip>
-```
+~~~
 
 Clean old data if neccessary:
 ```
